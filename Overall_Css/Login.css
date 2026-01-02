@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #1a1a1a;
+  color: #f7f7ff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #293241;
+  backdrop-filter: blur(8px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 3rem;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #facc15;
+  transition: 0.4s;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  margin-bottom: 0.5rem;
+}
+
+.dropdown-menu li a {
+  color: #facc15;
+}
+
+/* Auth container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #222;
+}
+
+.auth-box {
+  background: #111;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 450px;
+  height: 500px;
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
+  text-align: center;
+  color: #fff;
+}
+
+.auth-box h2 {
+  color: #facc15;
+  margin-bottom: 1rem;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: white;
+  color: bl;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button.login-btn {
+  background: #facc15;
+  color: #000;
+}
+
+.auth-box button.login-btn:hover {
+  background: #e5b800;
+}
+
+.auth-box button.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #333;
+  color: #fff;
+}
+
+.auth-box button.social-btn:hover {
+  background: #444;
+}
+
+.toggle-link {
+  color: #facc15;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Fade & slide up animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply animation to auth-box */
+.auth-box {
+  animation: fadeSlideUp 1s ease-out;
+}
+
+.footer {
+  /* margin-top: 30px; */
+  background: #111;
+  padding: 3rem 8%;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 1rem;
+  color: #facc15;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+.textbox {
+  border-radius: 3px;
+  height: 30px;
+}
+.submit {
+  height: 25px;
+  width: 80px;
+  text-align: center;
+}
+.submit:hover {
+  background-color: #facc15;
+  color: #000;
+}
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #facc15;
+}
+
+.footer .socials a {
+  margin-right: 1rem;
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+/* BACK TO TOP */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  background: #facc15;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+#backToTop i {
+  color: #111;
+  font-size: 1.2rem;
+}

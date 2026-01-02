@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Sports Club</title>
+    <link rel="stylesheet" href="/Overall_Css/home.css" />
+    <link rel="icon" type="image/x-icon" href="/Overall_Images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/Overall_Html/home.html">
+            <img src="/Overall_Images/logo.png" alt="LOGO" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/Overall_Html/home.html" class="active">Home</a></li>
+          <li><a href="/Overall_Html/about.html">About</a></li>
+          <li class="dropdown">
+            <a href="/Overall_Html/sports.html">Sports ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/football.html">Football</a></li>
+              <li><a href="/Overall_Html/basketball.html">Basketball</a></li>
+              <li><a href="/Overall_Html/swimming.html">Swimming</a></li>
+              <li><a href="/Overall_Html/tennis.html">Tennis</a></li>
+              <li><a href="/Overall_Html/athletics.html">Athletics</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="/Overall_Html/events.html">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/our.html">Our Events</a></li>
+              <li><a href="/Overall_Html/major.html">Major Events</a></li>
+            </ul>
+          </li>
+          <li><a href="/Overall_Html/gallery.html">Gallery</a></li>
+          <li><a href="/Overall_Html/membership.html">Join</a></li>
+          <li><a href="/Overall_Html/news.html">News</a></li>
+          <li><a href="/Overall_Html/contact.html">Contact</a></li>
+          <li><a href="/Overall_Html/Login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="news-marquee">
+        <div class="marquee-wrapper">
+          <div class="marquee-content">
+            <span
+              >⚽ Football: University Wins Championship!
+              &nbsp;&nbsp;&nbsp;</span
+            >
+            <span
+              >🏀 Basketball: Team Advances to Nationals!
+              &nbsp;&nbsp;&nbsp;</span
+            >
+            <span
+              >🏊 Swimming Gala: Record-Breaking Performances!
+              &nbsp;&nbsp;&nbsp;</span
+            >
+            <span>🎾 Tennis Open: Exciting Matches &nbsp;&nbsp;&nbsp;</span>
+            <span>🏃 Athletics Meet: Students Shine! &nbsp;&nbsp;&nbsp;</span>
+          </div>
+        </div>
+      </section>
+      <section class="hero" id="home">
+        <video autoplay muted loop playsinline class="hero-video">
+          <source src="/Overall_Images/hero.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <h1 class="animate-title">
+            Welcome to <span>University Sports Club</span>
+          </h1>
+          <p class="animate-subtitle">Where passion meets performance!</p>
+          <button class="btn pulse" onclick="scrollToSection('highlights')">
+            <i class="fa-solid fa-fire-flame-curved" style="color: #ff4000"></i>
+            Explore
+          </button>
+        </div>
+
+        <!-- floating sports icons animation -->
+        <div class="floating-icons">
+          <i class="fa-solid fa-futbol"></i>
+          <i class="fa-solid fa-basketball"></i>
+          <i class="fa-solid fa-person-swimming"></i>
+          <i class="fa-solid fa-baseball"></i>
+          <i class="fa-solid fa-medal"></i>
+        </div>
+      </section>
+
+      <!-- SPORTS HIGHLIGHTS -->
+      <section class="content" id="highlights">
+        <h2>Sports Highlights</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="/Overall_Images/football.jpg" alt="Football team" />
+            <div class="card-info">
+              <h3>Football</h3>
+              <p>
+                Our football team competes in inter-university championships
+                every year.
+              </p>
+            </div>
+            <div class="overlay">
+              <a href="/Overall_Html/football.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <img src="/Overall_Images/basketball.jpg" alt="Basketball game" />
+            <div class="card-info">
+              <h3>Basketball</h3>
+              <p>
+                Join the basketball squad and showcase your skills on the court.
+              </p>
+            </div>
+            <div class="overlay">
+              <a href="/Overall_Html/basketball.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+          </article>
+          <article class="card">
+            <img src="/Overall_Images/swimming.jpg" alt="Swimming pool" />
+            <div class="card-info">
+              <h3>Swimming</h3>
+              <p>
+                Dive into success with our professional swimming coaches and
+                facilities.
+              </p>
+            </div>
+            <div class="overlay">
+              <a href="/Overall_Html/swimming.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EVENTS -->
+      <section class="content" id="events">
+        <h2>Upcoming Events</h2>
+        <p>Check out our upcoming university sports events!</p>
+        <div class="events-carousel">
+          <button class="slide-btn left">&#10094;</button>
+          <div class="events-wrapper" id="eventsWrapper">
+            <div class="event-card">
+              <h3>Football Championship</h3>
+              <p>📅 15 Sep 2025 | 🏟 Main Stadium | 🌍 Campus Grounds</p>
+              <div class="countdown" data-date="2025-09-15T09:00:00"></div>
+              <a href="/Overall_Html/football.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+            <div class="event-card">
+              <h3>Basketball Tournament</h3>
+              <p>📅 20 Sep 2025 | 🏀 Indoor Arena | 🌍 Sports Complex</p>
+              <div class="countdown" data-date="2025-09-20T10:00:00"></div>
+              <a href="/Overall_Html/basketball.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+            <div class="event-card">
+              <h3>Swimming Gala</h3>
+              <p>📅 25 Sep 2025 | 🏊 Pool | 🌍 Aquatic Center</p>
+              <div class="countdown" data-date="2025-08-25T08:00:00"></div>
+              <a href="/Overall_Html/swimming.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+            <div class="event-card">
+              <h3>Tennis Open</h3>
+              <p>📅 30 Sep 2025 | 🎾 Tennis Court | 🌍 Sports Complex</p>
+              <div class="countdown" data-date="2025-09-30T09:30:00"></div>
+              <a href="/Overall_Html/tennis.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+            <div class="event-card">
+              <h3>Athletics Meet</h3>
+              <p>📅 05 Oct 2025 | 🏟 Track & Field | 🌍 Main Stadium</p>
+              <div class="countdown" data-date="2025-10-05T07:00:00"></div>
+              <a href="/Overall_Html/athletics.html" class="btn-small"
+                >⚡ Explore More</a
+              >
+            </div>
+          </div>
+          <button class="slide-btn right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- NEWS -->
+      <section class="news" id="news">
+        <h2 style="color: #facc15">Latest Sports News</h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-img">
+              <img src="/Overall_Images/football.jpg" alt="Football Match" />
+              <span class="news-date">Aug 20, 2025</span>
+              <span class="news-tag">Breaking</span>
+            </div>
+            <div class="news-content">
+              <h3>University Wins Football Championship</h3>
+              <p>
+                Our football team secured a thrilling victory in the
+                inter-college finals, bringing home the trophy.
+              </p>
+              <a href="news-football.html" class="btn-small">Read More</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img">
+              <img
+                src="/Overall_Images/basketball.jpg"
+                alt="Basketball Tournament"
+              />
+              <span class="news-date">Aug 15, 2025</span>
+            </div>
+            <div class="news-content">
+              <h3>Basketball Team Advances to Nationals</h3>
+              <p>
+                With an incredible performance, our basketball team has
+                qualified for Nationals.
+              </p>
+              <a href="news-basketball.html" class="btn-small">Read More</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img">
+              <img src="/Overall_Images/swimming.jpg" alt="Swimming Gala" />
+              <span class="news-date">Aug 10, 2025</span>
+            </div>
+            <div class="news-content">
+              <h3>Swimming Gala Highlights</h3>
+              <p>
+                The annual gala witnessed outstanding performances and
+                record-breaking laps.
+              </p>
+              <a href="news-swimming.html" class="btn-small">Read More</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img">
+              <img src="/Overall_Images/tennis.jpg" alt="Tennis Open" />
+              <span class="news-date">Aug 05, 2025</span>
+            </div>
+            <div class="news-content">
+              <h3>Exciting Start to University Tennis Open</h3>
+              <p>
+                The Tennis Open kicked off with electrifying rallies that
+                thrilled the crowd.
+              </p>
+              <a href="news-tennis.html" class="btn-small">Read More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="stats" id="achievements">
+        <h2 style="color: #facc15">Our Achievements</h2>
+        <div class="stats-grid">
+          <div class="stat">
+            <h3 class="counter" data-target="120">0</h3>
+            <p>Matches Played</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="35">0</h3>
+            <p>Trophies Won</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="450">0</h3>
+            <p>Student Participants</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="12">0</h3>
+            <p>Professional Coaches</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>UniSports</h3>
+          <p>
+            Promoting passion, teamwork, and excellence in sports at our
+            university.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Overall_Html/home.html">🏠 Home</a></li>
+            <li><a href="/Overall_Html/about.html">ℹ️ About</a></li>
+            <li><a href="/Overall_Html/sports.html">⚽ Sports</a></li>
+            <li><a href="/Overall_Html/events.html">📅 Events</a></li>
+            <li><a href="/Overall_Html/gallery.html">🖼️ Gallery</a></li>
+            <li><a href="/Overall_Html/contact.html">📩 Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>🏛️ Asia Pacific University of Technology and Innovation</p>
+          <p>📍Jalan Teknologi 5, Taman Teknologi</p>
+          <p>📧 info@apu.edu.my</p>
+          <p>📞 +60 3-8996 1000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 UniSports | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/Overall_Js/home.js"></script>
+  </body>
+</html>

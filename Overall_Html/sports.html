@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports | University Sports Club</title>
+    <link rel="stylesheet" href="/Overall_Css/sports.css" />
+    <link rel="icon" type="image/x-icon" href="/Overall_Images/logo.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/Overall_Html/home.html">
+            <img src="/Overall_Images/logo.png" alt="LOGO" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/Overall_Html/home.html">Home</a></li>
+          <li><a href="/Overall_Html/about.html">About</a></li>
+          <li class="dropdown">
+            <a href="/Overall_Html/sports.html" class="active">Sports ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/football.html">Football</a></li>
+              <li><a href="/Overall_Html/basketball.html">Basketball</a></li>
+              <li><a href="/Overall_Html/swimming.html">Swimming</a></li>
+              <li><a href="/Overall_Html/tennis.html">Tennis</a></li>
+              <li><a href="/Overall_Html/athletics.html">Athletics</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="/Overall_Html/events.html">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/our.html">Our Events</a></li>
+              <li><a href="/Overall_Html/major.html">Major Events</a></li>
+            </ul>
+          </li>
+          <li><a href="/Overall_Html/gallery.html">Gallery</a></li>
+          <li><a href="/Overall_Html/membership.html">Join</a></li>
+          <li><a href="/Overall_Html/news.html">News</a></li>
+          <li><a href="/Overall_Html/contact.html">Contact</a></li>
+          <li><a href="/Overall_Html/Login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="sports-hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>Explore <span>Our Sports</span></h1>
+        <p>
+          From football to athletics, discover the passion and excellence in
+          every sport.
+        </p>
+      </div>
+    </section>
+
+    <!-- SPORTS GRID -->
+    <section class="sports-grid">
+      <h2>All Sports</h2>
+      <div class="cards">
+        <!-- Football -->
+        <article class="card">
+          <img src="/Overall_Images/football.jpg" alt="Football" />
+          <div class="card-info">
+            <h3>Football</h3>
+            <p>
+              Our football team competes in inter-university championships every
+              year.
+            </p>
+          </div>
+          <div class="overlay">
+            <a href="/Overall_Html/football.html" class="btn-small"
+              >⚡ Explore More</a
+            >
+          </div>
+        </article>
+
+        <!-- Basketball -->
+        <article class="card">
+          <img src="/Overall_Images/basketball.jpg" alt="Basketball" />
+          <div class="card-info">
+            <h3>Basketball</h3>
+            <p>
+              Join the basketball squad and showcase your skills on the court.
+            </p>
+          </div>
+          <div class="overlay">
+            <a href="/Overall_Html/basketball.html" class="btn-small"
+              >⚡ Explore More</a
+            >
+          </div>
+        </article>
+
+        <!-- Swimming -->
+        <article class="card">
+          <img src="/Overall_Images/swimming.jpg" alt="Swimming" />
+          <div class="card-info">
+            <h3>Swimming</h3>
+            <p>
+              Dive into success with our professional swimming coaches and
+              facilities.
+            </p>
+          </div>
+          <div class="overlay">
+            <a href="/Overall_Html/swimming.html" class="btn-small"
+              >⚡ Explore More</a
+            >
+          </div>
+        </article>
+
+        <!-- Tennis -->
+        <article class="card">
+          <img src="/Overall_Images/tennis.jpg" alt="Tennis" />
+          <div class="card-info">
+            <h3>Tennis</h3>
+            <p>Compete in thrilling tennis matches under expert guidance.</p>
+          </div>
+          <div class="overlay">
+            <a href="/Overall_Html/tennis.html" class="btn-small"
+              >⚡ Explore More</a
+            >
+          </div>
+        </article>
+
+        <!-- Athletics -->
+        <article class="card">
+          <img src="/Overall_Images/athletics.jpg" alt="Athletics" />
+          <div class="card-info">
+            <h3>Athletics</h3>
+            <p>
+              Participate in track & field events, from sprints to marathons.
+            </p>
+          </div>
+          <div class="overlay">
+            <a href="/Overall_Html/athletics.html" class="btn-small"
+              >⚡ Explore More</a
+            >
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="sports-tabs-section">
+      <h2>Explore Sports</h2>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-btn active" data-sport="football">Football</button>
+        <button class="tab-btn" data-sport="basketball">Basketball</button>
+        <button class="tab-btn" data-sport="swimming">Swimming</button>
+        <button class="tab-btn" data-sport="tennis">Tennis</button>
+        <button class="tab-btn" data-sport="athletics">Athletics</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="tab-panels">
+        <!-- Football Panel -->
+        <div class="tab-panel active" id="football">
+          <ul class="events-list">
+            <li>15 Sep 2025 | Main Stadium | Football Championship</li>
+            <li>10 Oct 2025 | Campus Grounds | Friendly Match</li>
+          </ul>
+          <div class="stats-mini">
+            <div>
+              <span class="counter" data-target="50">0</span> Matches Played
+            </div>
+            <div>
+              <span class="counter" data-target="15">0</span> Trophies Won
+            </div>
+          </div>
+          <div class="carousel-wrapper">
+            <img src="/Overall_Images/football1.jpeg" alt="Football Match 1" />
+            <img src="/Overall_Images/football2.jpeg" alt="Football Match 2" />
+            <img src="/Overall_Images/football3.jpeg" alt="Celebration" />
+          </div>
+        </div>
+
+        <!-- Basketball Panel -->
+        <div class="tab-panel" id="basketball">
+          <ul class="events-list">
+            <li>20 Sep 2025 | Indoor Arena | National Qualifiers</li>
+            <li>05 Oct 2025 | Sports Complex | Friendly Tournament</li>
+          </ul>
+          <div class="stats-mini">
+            <div>
+              <span class="counter" data-target="40">0</span> Matches Played
+            </div>
+            <div>
+              <span class="counter" data-target="10">0</span> Trophies Won
+            </div>
+          </div>
+          <div class="carousel-wrapper">
+            <img
+              src="/Overall_Images/basketball1.jpeg"
+              alt="Basketball Game 1"
+            />
+            <img src="/Overall_Images/basketball2.jpeg" alt="Dunk" />
+            <img
+              src="/Overall_Images/basketball3.jpeg"
+              alt="Team Celebration"
+            />
+          </div>
+        </div>
+
+        <!-- Swimming Panel -->
+        <div class="tab-panel" id="swimming">
+          <ul class="events-list">
+            <li>25 Sep 2025 | Aquatic Center | Swimming Gala</li>
+            <li>15 Oct 2025 | University Pool | Inter-College Meet</li>
+          </ul>
+          <div class="stats-mini">
+            <div><span class="counter" data-target="60">0</span> Events</div>
+            <div>
+              <span class="counter" data-target="20">0</span> Medals Won
+            </div>
+          </div>
+          <div class="carousel-wrapper">
+            <img src="/Overall_Images/swimming1.jpeg" alt="Swimming Gala" />
+            <img src="/Overall_Images/swimming2.jpeg" alt="Diving" />
+            <img src="/Overall_Images/swimming3.jpeg" alt="Medal Ceremony" />
+          </div>
+        </div>
+
+        <!-- Tennis Panel -->
+        <div class="tab-panel" id="tennis">
+          <ul class="events-list">
+            <li>30 Sep 2025 | Tennis Court | Tennis Open</li>
+            <li>12 Oct 2025 | Sports Complex | Inter-College Matches</li>
+          </ul>
+          <div class="stats-mini">
+            <div>
+              <span class="counter" data-target="35">0</span> Matches Played
+            </div>
+            <div>
+              <span class="counter" data-target="12">0</span> Trophies Won
+            </div>
+          </div>
+          <div class="carousel-wrapper">
+            <img src="/Overall_Images/tennis1.jpeg" alt="Tennis Match" />
+            <img src="/Overall_Images/tennis2.jpeg" alt="Serve" />
+            <img src="/Overall_Images/tennis3.jpeg" alt="Trophy" />
+          </div>
+        </div>
+
+        <!-- Athletics Panel -->
+        <div class="tab-panel" id="athletics">
+          <ul class="events-list">
+            <li>05 Oct 2025 | Main Stadium | Athletics Meet</li>
+            <li>20 Oct 2025 | Track & Field | Relay Championship</li>
+          </ul>
+          <div class="stats-mini">
+            <div>
+              <span class="counter" data-target="80">0</span> Participants
+            </div>
+            <div>
+              <span class="counter" data-target="25">0</span> Medals Won
+            </div>
+          </div>
+          <div class="carousel-wrapper">
+            <img src="/Overall_Images/athletics1.jpeg" alt="Track Event" />
+            <img src="/Overall_Images/athletics2.jpeg" alt="Relay Race" />
+            <img src="/Overall_Images/athletics3.jpeg" alt="Medal Ceremony" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>UniSports</h3>
+          <p>
+            Promoting passion, teamwork, and excellence in sports at our
+            university.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Overall_Html/home.html">🏠 Home</a></li>
+            <li><a href="/Overall_Html/about.html">ℹ️ About</a></li>
+            <li><a href="/Overall_Html/sports.html">⚽ Sports</a></li>
+            <li><a href="/Overall_Html/events.html">📅 Events</a></li>
+            <li><a href="/Overall_Html/gallery.html">🖼️ Gallery</a></li>
+            <li><a href="/Overall_Html/contact.html">📩 Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>🏛️ Asia Pacific University of Technology and Innovation</p>
+          <p>📍Jalan Teknologi 5, Taman Teknologi</p>
+          <p>📧 info@apu.edu.my</p>
+          <p>📞 +60 3-8996 1000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 UniSports | All Rights Reserved</p>
+      </div>
+    </footer>
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/Overall_Js/sports.js"></script>
+  </body>
+</html>

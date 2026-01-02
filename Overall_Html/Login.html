@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Signup | UniSports</title>
+    <!-- <link rel="stylesheet" href="/Overall_Css/home.css" /> -->
+    <!-- <link rel="stylesheet" href="/Overall_Css/contact.css" /> -->
+    <link rel="icon" type="image/x-icon" href="/Overall_Images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/Overall_Css/Login.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/Overall_Html/home.html">
+            <img src="/Overall_Images/logo.png" alt="LOGO" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/Overall_Html/home.html">Home</a></li>
+          <li><a href="/Overall_Html/about.html">About</a></li>
+          <li class="dropdown">
+            <a href="/Overall_Html/sports.html">Sports ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/football.html">Football</a></li>
+              <li><a href="/Overall_Html/basketball.html">Basketball</a></li>
+              <li><a href="/Overall_Html/swimming.html">Swimming</a></li>
+              <li><a href="/Overall_Html/tennis.html">Tennis</a></li>
+              <li><a href="/Overall_Html/athletics.html">Athletics</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="/Overall_Html/events.html">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/our.html">Our Events</a></li>
+              <li><a href="/Overall_Html/major.html">Major Events</a></li>
+            </ul>
+          </li>
+          <li><a href="/Overall_Html/gallery.html">Gallery</a></li>
+          <li><a href="/Overall_Html/membership.html">Join</a></li>
+          <li><a href="/Overall_Html/news.html">News</a></li>
+          <li><a href="/Overall_Html/contact.html">Contact</a></li>
+          <li>
+            <a href="/Overall_Html/Login.html" class="active">Login</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="auth-container">
+      <div class="auth-box" id="authBox">
+        <h2 id="authTitle">Sign Up</h2>
+        <input type="text" id="name" placeholder="Full Name" />
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <button class="login-btn" id="authBtn">Sign Up</button>
+
+        <p>Or continue with</p>
+        <button class="social-btn" id="googleBtn">
+          <i class="fa-brands fa-google"></i>Google
+        </button>
+        <button class="social-btn" id="facebookBtn">
+          <i class="fa-brands fa-facebook"></i>Facebook
+        </button>
+        <button class="social-btn" id="appleBtn">
+          <i class="fa-brands fa-apple"></i>Apple
+        </button>
+
+        <p id="toggleText">
+          Already have an account?
+          <span class="toggle-link" id="toggleAuth">Login</span>
+        </p>
+      </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>UniSports</h3>
+          <p>
+            Promoting passion, teamwork, and excellence in sports at our
+            university.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Overall_Html/home.html">🏠 Home</a></li>
+            <li><a href="/Overall_Html/about.html">ℹ️ About</a></li>
+            <li><a href="/Overall_Html/sports.html">⚽ Sports</a></li>
+            <li><a href="/Overall_Html/events.html">📅 Events</a></li>
+            <li><a href="/Overall_Html/gallery.html">🖼️ Gallery</a></li>
+            <li><a href="/Overall_Html/contact.html">📩 Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>🏛️ Asia Pacific University of Technology and Innovation</p>
+          <p>📍Jalan Teknologi 5, Taman Teknologi</p>
+          <p>📧 info@apu.edu.my</p>
+          <p>📞 +60 3-8996 1000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 UniSports | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+    <script src="/Overall_JS/Login.js"></script>
+  </body>
+</html>

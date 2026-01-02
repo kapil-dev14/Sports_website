@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #293241;
+  backdrop-filter: blur(8px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 3rem;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #facc15;
+  transition: 0.4s;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  margin-bottom: 0.5rem;
+}
+
+.dropdown-menu li a {
+  color: #facc15;
+}
+body {
+  background: #111;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 45vh;
+  background: url("athletics-hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: #ff4d00;
+  margin-bottom: 0.5rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+/* Floating running icons */
+.runners {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  z-index: 3;
+}
+.runners i {
+  position: absolute;
+  font-size: 2rem;
+  color: rgba(255, 77, 0, 0.8);
+  animation: run-across 6s linear infinite;
+  overflow: hidden;
+}
+.runners i:nth-child(1) {
+  top: 25%;
+  left: -5%;
+  animation-delay: 0s;
+}
+.runners i:nth-child(2) {
+  top: 55%;
+  left: -10%;
+  animation-delay: 2s;
+}
+.runners i:nth-child(3) {
+  top: 75%;
+  left: -15%;
+  animation-delay: 4s;
+}
+
+@keyframes run-across {
+  0% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  25% {
+    transform: translateX(30vw) translateY(-15px) rotate(15deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(60vw) translateY(0) rotate(180deg);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translateX(90vw) translateY(-10px) rotate(270deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(120vw) translateY(0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Team Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 25px #ff4d00;
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  /* height: 400px; */
+}
+.card-info {
+  padding: 1rem;
+}
+.card-info h3 {
+  color: #ff4d00;
+  margin: 0.5rem 0;
+}
+.card-info p {
+  color: #ddd;
+}
+
+/* Schedule Table */
+table {
+  width: 90%;
+  margin: 1.5rem auto 3rem;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+th,
+td {
+  padding: 0.8rem 1rem;
+  text-align: center;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+th {
+  background: #222;
+  color: #ff4d00;
+}
+
+/* Achievements */
+.stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 2rem;
+}
+.stat {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  flex: 1 1 150px;
+}
+.stat h3 {
+  font-size: 2rem;
+  color: #ff4d00;
+}
+.stat p {
+  color: #ddd;
+  margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .card img {
+    height: 200px;
+  }
+}
+
+/* FOOTER */
+.footer {
+  background: #000;
+  padding: 3rem 8%;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 1rem;
+  color: #facc15;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+.textbox {
+  border-radius: 3px;
+  height: 30px;
+}
+.submit {
+  height: 25px;
+  width: 80px;
+  text-align: center;
+}
+.submit:hover {
+  background-color: #facc15;
+  color: #000;
+}
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #facc15;
+}
+
+.footer .socials a {
+  margin-right: 1rem;
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* BACK TO TOP */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #facc15;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+#backToTop i {
+  color: #111;
+  font-size: 1.2rem;
+}

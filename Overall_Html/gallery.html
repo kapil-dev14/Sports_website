@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - UniSports</title>
+    <link rel="stylesheet" href="/Overall_Css/home.css" />
+    <link rel="stylesheet" href="/Overall_Css/gallery.css" />
+    <link rel="icon" type="image/x-icon" href="/Overall_Images/logo.png" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/Overall_Html/home.html">
+            <img src="/Overall_Images/logo.png" alt="LOGO" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/Overall_Html/home.html">Home</a></li>
+          <li><a href="/Overall_Html/about.html">About</a></li>
+          <li class="dropdown">
+            <a href="/Overall_Html/sports.html">Sports ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/football.html">Football</a></li>
+              <li><a href="/Overall_Html/basketball.html">Basketball</a></li>
+              <li><a href="/Overall_Html/swimming.html">Swimming</a></li>
+              <li><a href="/Overall_Html/tennis.html">Tennis</a></li>
+              <li><a href="/Overall_Html/athletics.html">Athletics</a></li>
+            </ul>
+          </li>
+          <!-- <li><a href="events.html">Events</a></li> -->
+          <li class="dropdown">
+            <a href="/Overall_Html/events.html">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/our.html">Our Events</a></li>
+              <li><a href="/Overall_Html/major.html">Major Events</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/Overall_Html/gallery.html" class="active">Gallery</a>
+          </li>
+          <li><a href="/Overall_Html/membership.html">Join</a></li>
+          <li><a href="/Overall_Html/news.html">News</a></li>
+          <li><a href="/Overall_Html/contact.html">Contact</a></li>
+          <li><a href="/Overall_Html/Login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="gallery-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Sports Gallery</h1>
+          <p>
+            Explore our memorable moments from all university sports events!
+          </p>
+        </div>
+      </section>
+
+      <!-- Filters -->
+      <section class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+        <button class="filter-btn" data-filter="basketball">Basketball</button>
+        <button class="filter-btn" data-filter="swimming">Swimming</button>
+        <button class="filter-btn" data-filter="tennis">Tennis</button>
+        <button class="filter-btn" data-filter="athletics">Athletics</button>
+      </section>
+
+      <!-- Gallery Grid -->
+      <section class="gallery-grid">
+        <!-- Example Image -->
+        <div class="gallery-item football">
+          <img src="/Overall_Images/football1.jpeg" alt="Football Match" />
+          <div class="overlay">
+            <button class="view-btn">🔍 View</button>
+          </div>
+        </div>
+
+        <div class="gallery-item basketball">
+          <img src="/Overall_Images/basketball1.jpeg" alt="Basketball Game" />
+          <div class="overlay">
+            <button class="view-btn">🔍 View</button>
+          </div>
+        </div>
+
+        <div class="gallery-item swimming">
+          <img src="/Overall_Images/swimming1.jpeg" alt="Swimming Gala" />
+          <div class="overlay">
+            <button class="view-btn">🔍 View</button>
+          </div>
+        </div>
+
+        <div class="gallery-item tennis">
+          <img src="/Overall_Images/tennis1.jpeg" alt="Tennis Open" />
+          <div class="overlay">
+            <button class="view-btn">🔍 View</button>
+          </div>
+        </div>
+
+        <div class="gallery-item athletics">
+          <img src="/Overall_Images/athletics1.jpeg" alt="Athletics Event" />
+          <div class="overlay">
+            <button class="view-btn">🔍 View</button>
+          </div>
+        </div>
+
+        <!-- Add more images here -->
+      </section>
+
+      <!-- Lightbox Modal -->
+      <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" src="" alt="Expanded Image" />
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>UniSports</h3>
+          <p>
+            Promoting passion, teamwork, and excellence in sports at our
+            university.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Overall_Html/home.html">🏠 Home</a></li>
+            <li><a href="/Overall_Html/about.html">ℹ️ About</a></li>
+            <li><a href="/Overall_Html/sports.html">⚽ Sports</a></li>
+            <li><a href="/Overall_Html/events.html">📅 Events</a></li>
+            <li><a href="/Overall_Html/gallery.html">🖼️ Gallery</a></li>
+            <li><a href="/Overall_Html/contact.html">📩 Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>🏛️ Asia Pacific University of Technology and Innovation</p>
+          <p>📍Jalan Teknologi 5, Taman Teknologi</p>
+          <p>📧 info@apu.edu.my</p>
+          <p>📞 +60 3-8996 1000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 UniSports | All Rights Reserved</p>
+      </div>
+    </footer>
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/Overall_Js/gallery.js"></script>
+  </body>
+</html>

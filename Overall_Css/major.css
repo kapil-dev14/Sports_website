@@ -1,0 +1,299 @@
+/* Reuse the same styling as our.css for hero, cards, buttons, but tweak hero height and colors */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* background-color: #000; */
+  background: #232526;
+  color: #f7f7ff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #293241;
+  backdrop-filter: blur(8px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 3rem;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #facc15;
+  transition: 0.4s;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  margin-bottom: 0.5rem;
+}
+
+.dropdown-menu li a {
+  color: #facc15;
+}
+
+.events-hero {
+  position: relative;
+  height: 55vh;
+  background: url("major-hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+.events-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.1),
+    rgba(0, 0, 0, 0.6)
+  );
+}
+.events-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 4rem);
+  color: #facc15;
+  margin-bottom: 0.5rem;
+}
+
+/* Event Grid / Card Styling */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+.event-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.event-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 35px #facc15cc;
+}
+.event-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.event-card:hover .event-img img {
+  transform: scale(1.08);
+}
+.event-date {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #facc15;
+  color: #000;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Countdown Timer Styling */
+.countdown {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #f1f1f1;
+  font-weight: bold;
+}
+.btn-small {
+  background: #facc15;
+  color: #000;
+  border-radius: 6px;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.btn-small:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 12px #facc15;
+}
+
+/* Category Colors */
+.event-card.sports .event-date {
+  background: #3b82f6;
+  color: #fff;
+}
+.event-card.fitness .event-date {
+  background: #22c55e;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .events-hero h1 {
+    font-size: 2.5rem;
+  }
+}
+.footer {
+  background: #000;
+  padding: 3rem 8%;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 1rem;
+  color: #facc15;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+.textbox {
+  border-radius: 3px;
+  height: 30px;
+}
+.submit {
+  height: 25px;
+  width: 80px;
+  text-align: center;
+}
+.submit:hover {
+  background-color: #facc15;
+  color: #000;
+}
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #facc15;
+}
+
+.footer .socials a {
+  margin-right: 1rem;
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+/* Countdown Timer Styling */
+.countdown {
+  margin: 0.8rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffeb3b; /* bright yellow for visibility */
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent dark background */
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(255, 235, 59, 0.7); /* glowing effect */
+  letter-spacing: 1px;
+  font-family: "Poppins", sans-serif;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.countdown:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 235, 59, 1);
+}
+
+/* BACK TO TOP */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #facc15;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+#backToTop i {
+  color: #111;
+  font-size: 1.2rem;
+}

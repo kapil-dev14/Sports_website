@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniSports | Events</title>
+    <link rel="stylesheet" href="/Overall_Css/events.css" />
+    <link rel="icon" type="image/x-icon" href="/Overall_Images/logo.png" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/Overall_Html/home.html">
+            <img src="/Overall_Images/logo.png" alt="LOGO" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/Overall_Html/home.html">Home</a></li>
+          <li><a href="/Overall_Html/about.html">About</a></li>
+          <li class="dropdown">
+            <a href="/Overall_Html/sports.html">Sports ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/football.html">Football</a></li>
+              <li><a href="/Overall_Html/basketball.html">Basketball</a></li>
+              <li><a href="/Overall_Html/swimming.html">Swimming</a></li>
+              <li><a href="/Overall_Html/tennis.html">Tennis</a></li>
+              <li><a href="/Overall_Html/athletics.html">Athletics</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="/Overall_Html/events.html" class="active">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="/Overall_Html/our.html">Our Events</a></li>
+              <li><a href="/Overall_Html/major.html">Major Events</a></li>
+            </ul>
+          </li>
+          <li><a href="/Overall_Html/gallery.html">Gallery</a></li>
+          <li><a href="/Overall_Html/membership.html">Join</a></li>
+          <li><a href="/Overall_Html/news.html">News</a></li>
+          <li><a href="/Overall_Html/contact.html">Contact</a></li>
+          <li><a href="/Overall_Html/Login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="events-hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>Upcoming Events</h1>
+        <p>
+          Stay updated with the latest university sports events & activities!
+        </p>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="event-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="football">Football</button>
+      <button class="filter-btn" data-filter="basketball">Basketball</button>
+      <button class="filter-btn" data-filter="swimming">Swimming</button>
+      <button class="filter-btn" data-filter="tennis">Tennis</button>
+    </section>
+
+    <!-- Event Cards -->
+    <section class="events-grid">
+      <div class="event-card football">
+        <div class="event-img">
+          <img src="/Overall_Images/football.jpg" alt="Football Event" />
+          <span class="event-date">Sep 15, 2025</span>
+        </div>
+        <div class="event-content">
+          <h3>Inter-University Football Championship</h3>
+          <p>Cheer for our football team at the big inter-university clash.</p>
+          <a href="#" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="event-card basketball">
+        <div class="event-img">
+          <img src="/Overall_Images/basketball.jpg" alt="Basketball Event" />
+          <span class="event-date">Oct 10, 2025</span>
+        </div>
+        <div class="event-content">
+          <h3>City College Basketball Friendly</h3>
+          <p>Exciting match with our neighbors — don’t miss it!</p>
+          <a href="#" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="event-card swimming">
+        <div class="event-img">
+          <img src="/Overall_Images/swimming.jpg" alt="Swimming Event" />
+          <span class="event-date">Oct 22, 2025</span>
+        </div>
+        <div class="event-content">
+          <h3>Annual Swimming Gala</h3>
+          <p>Record-breaking races and thrilling performances await.</p>
+          <a href="#" class="btn-small">View Details</a>
+        </div>
+      </div>
+      <div class="event-card tennis">
+        <div class="event-img">
+          <img src="/Overall_Images/tennis.jpg" alt="tennis Event" />
+          <span class="event-date">Sep 28, 2025</span>
+        </div>
+        <div class="event-content">
+          <h3>Intra College Tennis Friendly</h3>
+          <p>Exciting match with in college — don't miss it!</p>
+          <a href="#" class="btn-small">View Details</a>
+        </div>
+      </div>
+      <div class="event-card athletics">
+        <div class="event-img">
+          <img src="/Overall_Images/athletics.jpg" alt="athletics Event" />
+          <span class="event-date">Oct 05, 2025</span>
+        </div>
+        <div class="event-content">
+          <h3>Inter University Athletics Championship</h3>
+          <p>Exciting match with our neighbors — don't miss it!</p>
+          <a href="#" class="btn-small">View Details</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel -->
+    <section class="featured-carousel">
+      <h2>Featured Highlights</h2>
+      <div class="carousel-container">
+        <button class="carousel-btn left">&#10094;</button>
+        <div class="carousel-wrapper">
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight1.jpg" alt="" />
+            <h3>Football Derby</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight2.jpg" alt="" />
+            <h3>Basketball Finals</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight3.jpg" alt="" />
+            <h3>Swimming Gala</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight4.jpg" alt="" />
+            <h3>Tennis Finals</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight5.jpg" alt="" />
+            <h3>Running Finals</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight6.jpg" alt="" />
+            <h3>Football Game</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight7.jpg" alt="" />
+            <h3>Swimming Gala</h3>
+          </div>
+          <div class="carousel-card">
+            <img src="/Overall_Images/highlight8.jpg" alt="" />
+            <h3>Basketball Finals</h3>
+          </div>
+        </div>
+        <button class="carousel-btn right">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>UniSports</h3>
+          <p>
+            Promoting passion, teamwork, and excellence in sports at our
+            university.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Overall_Html/home.html">🏠 Home</a></li>
+            <li><a href="/Overall_Html/about.html">ℹ️ About</a></li>
+            <li><a href="/Overall_Html/sports.html">⚽ Sports</a></li>
+            <li><a href="/Overall_Html/events.html">📅 Events</a></li>
+            <li><a href="/Overall_Html/gallery.html">🖼️ Gallery</a></li>
+            <li><a href="/Overall_Html/contact.html">📩 Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>🏛️ Asia Pacific University of Technology and Innovation</p>
+          <p>📍Jalan Teknologi 5, Taman Teknologi</p>
+          <p>📧 info@apu.edu.my</p>
+          <p>📞 +60 3-8996 1000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 UniSports | All Rights Reserved</p>
+      </div>
+    </footer>
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/Overall_Js/events.js"></script>
+  </body>
+</html>
